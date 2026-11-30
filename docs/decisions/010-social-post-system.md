@@ -66,3 +66,10 @@ Owner choices: **Threads only** (free API; X now costs $0.015/post, $0.20 with a
 - Drafting: Claude Code writes each week's batch as a PR. A scheduled cloud routine can take this
   over once GitHub is connected to the owner's Claude account.
 - `content.yaml` facts refreshed (Nov 2026 prices, speeds, 14,000/13,000 points; ¥63,984 not ¥100,000).
+
+## Update 2026-11-30: manual scheduling
+
+The Threads API needs a Meta developer app, which requires a personal Facebook login. The owner
+declined, so posting is manual: Claude drafts a weekly batch (validated with `prepare_text`: #PR,
+≤500 chars, site link, no confidential reward terms) and the owner schedules each post in the Threads
+app. `threads-post.yml` and `threads-token-refresh.yml` are disabled, not deleted, so automation can be resumed.

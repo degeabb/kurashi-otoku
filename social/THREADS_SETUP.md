@@ -1,3 +1,6 @@
+> **Status (2026-11-30): paused.** The owner schedules posts by hand in the Threads app instead
+> (no Meta developer account). Both workflows are disabled in GitHub (Actions → workflow → Enable to resume).
+
 # Threads auto-posting — one-time setup (~20 min)
 
 Daily posting is done by `.github/workflows/threads-post.yml` (20:00 JST). It posts the next

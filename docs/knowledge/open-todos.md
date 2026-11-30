@@ -14,7 +14,10 @@
 - [x] **Social promo + AI post system** — draft-generation MVP built 2026-07-19 in `social/`
       (X/Threads/Instagram, 7 langs, draft→manual-post; see decisions/010). Needs user's
       `ANTHROPIC_API_KEY` to run for real.
-  - [ ] Phase 2: optional Threads auto-post (free API) after Meta App Review
+  - [x] Phase 2 auto-post pipeline built (social/post_threads.py + 2 workflows), then PAUSED 2026-11-30:
+        owner chose manual scheduling in the Threads app (no Meta developer account / Facebook login).
+        Workflows disabled in GitHub; re-enable per social/THREADS_SETUP.md if that changes.
+  - [ ] Weekly: Claude drafts 7 posts (ja/en alternating, #PR first line), owner schedules them in Threads at 20:00 JST
   - [ ] Proper 1080×1080 Instagram images (currently reuses 1200×630 OG cards)
 - [ ] Regenerate OG images if branding/taglines change (gen script: scratchpad/make_og.py)
 
