@@ -85,7 +85,9 @@
   - 2026-11-14 web check → updated SIM pages (7 langs): docomo MAX ¥7,315→¥8,448, au MAX+ ¥7,238→¥7,788,
     Rakuten shown at regular price ¥1,078~/¥3,278 (family-discount ¥3,168 noted), ahamo shown at new
     Dec 1 2026 tiers (40GB ¥3,135 / 60GB ¥4,125 / 120GB ¥5,115) with "¥2,970 until Nov 30" note
-  - [ ] After 2026-12-01: drop the ahamo "until Nov 30" note
+  - [x] After 2026-12-01: drop the ahamo "until Nov 30" note (done 2026-12-04)
+  - [x] Rakuten overseas data 2GB → 10GB/month (campaign 3503 from 2026-12-01, end date TBD; 2GB counts
+        toward plan usage) on 7 SIM pages, 2026-12-04. Re-check monthly: if the campaign ends, revert to 2GB.
   - 2026-11-17 official-page check (mineo.jp, uqwimax.jp, softbank.jp): My Soku ¥990 is max 1.5 Mbps (was 3);
     UQ con ¥2,948→¥2,728 (Tokutoku 2 w/ discounts); SoftBank con replaced (PayToku Unlimited closed to new
     sign-ups 2026-06-01) with Teigaku Unlimited ¥8,008. My Pita / Comicomi Value / Tokutoku 2 / PayToku2 confirmed.

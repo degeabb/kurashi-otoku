@@ -32,6 +32,9 @@ items:
       Measured average speeds (みんなのネット回線速度, Nov 2026): fastest download au 162 Mbps,
       docomo 149, SoftBank 143; Rakuten Mobile 105 Mbps download but the fastest upload of the
       10 (26 Mbps). MVNOs like IIJmio and mineo slow down at lunchtime.
+      Rakuten Mobile overseas: 10GB/month high-speed data in 100+ countries (campaign from Dec 1, 2026,
+      end date undecided; 2GB of it counts toward plan usage), ¥500 per extra 1GB, free calls to Japanese
+      numbers via the Rakuten Link app.
 
   - id: fixed-cost-savings
     type: overview
