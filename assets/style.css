@@ -538,3 +538,8 @@ details.faq-item[open] summary { margin-bottom: 8px; }
 @media (max-width: 750px) { .speed-row { grid-template-columns: 84px 1fr 92px; gap: 6px; font-size: 12px; } .speed-val small { display: block; } }
 .pr-notice a { color: inherit; text-decoration: underline; }
 .speed-bar--up span { background: var(--green); }
+
+/* Rakuten Borderless (overseas 10GB) banner inside the Rakuten plan card */
+.borderless-banner { margin: 14px 0 2px; }
+.borderless-banner img { display:block; width:100%; max-width:720px; height:auto; border-radius:10px; margin:0 auto; }
+.borderless-banner p { font-size:13px; line-height:1.6; color:var(--ink-muted); margin:8px auto 0; max-width:720px; }
